@@ -58,7 +58,8 @@
       "Bash(echo:*)",
       "Bash(killall:*)",
       "Bash(./add-global-notifications.sh:*)",
-      "Bash(git log:*)"
+      "Bash(git log:*)",
+      "Bash(/Users/xuexinhai/Desktop/UEH_副本/create-logo.sh:*)"
     ],
     "deny": []
   }
